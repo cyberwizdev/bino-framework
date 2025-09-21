@@ -208,6 +208,8 @@ async def shutdown():
 # Debug mode entry point (not used in tavo dev)
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     logger.warning("⚠️ Running via main.py directly. For HMR, use: `tavo dev`")
     uvicorn.run(
         "main:app",

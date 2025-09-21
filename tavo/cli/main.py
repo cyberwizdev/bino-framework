@@ -16,6 +16,8 @@ import os
 from .commands import create as create_module, build as build_module, install as install_module
 from .commands import dev as dev_module, start as start_module
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(
     level=logging.INFO,

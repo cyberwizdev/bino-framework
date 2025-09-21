@@ -4,9 +4,9 @@
   "description": "A Tavo full-stack application",
   "type": "module",
   "scripts": {
-    "dev": "tavo dev",
-    "build": "tavo build",
-    "start": "python -m uvicorn backend.main:app --host 0.0.0.0 --port 3000",
+    "dev": "node init && tavo dev",
+    "build": "node init && tavo build",
+    "start": "node init && python -m uvicorn backend.main:app --host 0.0.0.0 --port 3000",
     "doctor": "tavo doctor"
   },
   "dependencies": {
