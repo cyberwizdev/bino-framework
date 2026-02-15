@@ -66,7 +66,7 @@ sudo apt install nodejs npm python3-venv
 ### 1. Create a new project
 
 ```bash
-tavo new myapp
+tavo create myapp
 ```
 
 This sets up a project with:
